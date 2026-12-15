@@ -27,6 +27,22 @@ To add a price to new copy, wrap it the same way, for example `<span data-price=
 
 Edit `cavity-listicle/index.html` or `hygienist-advertorial/index.html` and push to `main`. The site redeploys in about a minute. Images live in each page's `img/` folder.
 
+## Packaging: bag or boxes
+
+The pages show Monthly as one 60-piece bag with no individual sachets. Before that, they showed three 20-piece boxes of individually wrapped sachets. Three commits made the switch:
+
+- `b86a1e3`: bag image in the listicle offer and the advertorial sticky bar, and "60 pieces" copy on the listicle
+- `c85240a`: advertorial checklist, final offer bullet and FAQ describe one bag
+- `978a339`: advertorial "Made for Real Life" describes the bag
+
+To go back to boxes and sachets, revert all three in one go, then push:
+
+```bash
+git revert --no-edit 978a339 c85240a b86a1e3
+```
+
+Prices aren't affected; they still come from toothpod.co.
+
 ## Setup (once)
 
 1. **Pages source:** Settings → Pages → Build and deployment → Source: **GitHub Actions**.
