@@ -220,7 +220,10 @@ h1{letter-spacing:-.005em}
 /* Match the Shopify theme: headings without their own line-height use 1.25 */
 .reviews h2,.faq h2,.final h2,.review h3{line-height:1.25}
 
-/* Prices in either currency fit the three boxes */
+/* Prices in either currency fit the pack card; one 60-piece bag */
+.packs.one{grid-template-columns:minmax(0,1fr);max-width:230px;margin-left:auto;margin-right:auto}
+.packs.one .pack img{aspect-ratio:4/5;object-fit:contain;background:#fff}
+.packs.one .lbl{text-align:center}.packs.one .price{justify-content:center}
 .packs.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .pack .price{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:4px}
 .pack .price s{margin-right:0}
@@ -374,15 +377,13 @@ h1{letter-spacing:-.005em}
     <div class="offer-art">
       <div class="seal"><span><b>20%</b>OFF</span></div>
       <h3>Subscribe &amp;<br><span>Save 20%</span></h3>
-      <div class="packs three">
-        <div class="pack"><img src="img/box.jpg" alt="Toothpod box of 20 dental chews, showing its oral health benefits" width="480" height="480"><div class="lbl">Box 1</div><div class="price free"><s data-price="box.once">$20</s><span data-price="box.first">$16</span></div></div>
-        <div class="pack"><img src="img/box.jpg" alt="Toothpod box of 20 dental chews, showing its oral health benefits" width="480" height="480"><div class="lbl">Box 2</div><div class="price free"><s data-price="box.once">$20</s><span data-price="box.first">$16</span></div></div>
-        <div class="pack"><img src="img/box.jpg" alt="Toothpod box of 20 dental chews, showing its oral health benefits" width="480" height="480"><div class="lbl">Box 3</div><div class="price free"><s data-price="box.once">$20</s><span data-price="box.first">$16</span></div></div>
+      <div class="packs one">
+        <div class="pack"><img src="img/bag.jpg" alt="Toothpod 60-piece bag of peppermint dental smart gum" width="720" height="900"><div class="lbl">60-piece bag</div><div class="price free"><s data-price="monthly.once">$60</s><span data-price="monthly.first">$48</span></div></div>
       </div>
     </div>
     <div class="offer-box">
       <span class="tag">Most Popular | Sold Out Twice</span>
-      <div class="big">3 Boxes for <span data-price="monthly.first">$48</span></div>
+      <div class="big">60 Pieces for <span data-price="monthly.first">$48</span></div>
       <p class="sub">A full 30-day supply (60 pieces) at 2 a day with Subscribe &amp; Save: 20% off your first order, then 25% off every refill. Free shipping, and cancel after two paid orders. Or <span data-price="monthly.once">$60</span> one-time.</p>
       <div class="stars"><svg viewBox="0 0 94 18" aria-hidden="true"><defs><clipPath id="s0"><rect width="86.4" height="18"/></clipPath></defs><g fill="#d9e6ea"><g transform="translate(0 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(19 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(38 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(57 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(76 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g></g><g fill="#f5b915" clip-path="url(#s0)"><g transform="translate(0 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(19 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(38 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(57 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g><g transform="translate(76 0)"><path d="M9 1.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L9 13.6l-4.8 2.5.9-5.4L1.2 6.9l5.4-.8z"/></g></g></svg><span>4.6/5 from 121 verified reviews</span></div>
       <div class="name">Toothpod<br>Dental Smart Gum</div>
@@ -441,13 +442,13 @@ h1{letter-spacing:-.005em}
     <details><summary>How often should I chew it?</summary><p>Every day, at least twice: after lunch and after dinner, or after every meal and snack. In the clinical pilot study, people chewed 4 a day, and their plaque scores climbed back up within a week of stopping. Like brushing, it works as a daily habit, not an emergency backup.</p></details>
     <details><summary>Do I swallow it?</summary><p>No. Chew one Toothpod for 10 to 15 minutes after a meal, snack or coffee, then spit it out like regular gum.</p></details>
     <details><summary>What's in it?</summary><p>Hydroxyapatite, xylitol, magnolia bark extract and resveratrol, sweetened with xylitol, other sugar alcohols and sucralose. No fluoride, aspartame, artificial dyes or refined sugar. The full ingredient list is printed on every box.</p></details>
-    <details><summary>Is xylitol OK for my stomach?</summary><p>Sugar alcohols like xylitol can upset sensitive stomachs in large amounts. You spit the gum out, but if you're sensitive, check with your doctor. Xylitol is toxic to dogs, so keep boxes and packets away from pets.</p></details>
+    <details><summary>Is xylitol OK for my stomach?</summary><p>Sugar alcohols like xylitol can upset sensitive stomachs in large amounts. You spit the gum out, but if you're sensitive, check with your doctor. Xylitol is toxic to dogs, so keep Toothpod away from pets.</p></details>
     <details><summary>What if it doesn't work for me?</summary><p>Every order has a 30-day money-back guarantee. If it's not right for you, just ask for a refund.</p></details>
   </section>
 
   <section class="final" aria-label="Final offer">
     <h2>Save 20% on Your First Month</h2>
-    <p>Get a 30-day supply (3 boxes) for <span data-price="monthly.first">$48</span> with Subscribe &amp; Save, then 25% off every refill, with free shipping to your door. Toothpod has sold out twice, so check availability while it's in stock. 30-day money-back guarantee.</p>
+    <p>Get a 30-day supply (60 pieces) for <span data-price="monthly.first">$48</span> with Subscribe &amp; Save, then 25% off every refill, with free shipping to your door. Toothpod has sold out twice, so check availability while it's in stock. 30-day money-back guarantee.</p>
     <a class="btn" href="https://toothpod.co/#shop">Check Availability</a>
     <p class="keep">Brush twice a day. Chew Toothpod after every meal.</p>
   </section>
