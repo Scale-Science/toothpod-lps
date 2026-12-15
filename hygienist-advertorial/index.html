@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Toothpod Hygienist Advertorial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a trusted health-news story told by a hygienist, warm and plain, clinical where it counts
+   IDEA: a newspaper health feature that turns into a dental chart, the hygienist's own paperwork
+   PICTURE: the Toothpod pouch beside a coffee cup, then a live pH chart and a before/after plaque score
+   COLOUR and TYPE: Toothpod navy and teal on white, Poppins for heads (rounded, like the logo), Source Serif for reading
+   LAYOUT: one reading column, wide figures and offer cards breaking out, sticky product bar on top */
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#111111;--soft:#555555;
+--navy:#1d3a6b;--teal:#2aa3b5;--tint:#eef7f9;
+--line:#e2e6ea;--card:#ffffff;--good:#137a52;--warn:#c4543b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Poppins,system-ui,sans-serif;letter-spacing:.2px;overflow-x:clip;padding-bottom:110px}
+.ui{font-family:Poppins,system-ui,sans-serif}
+h1,h2,h3,h4{font-family:"Quicksand","Poppins",system-ui,sans-serif}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;font-weight:700;text-wrap:balance;margin:.3em 0 .5em;color:var(--ink)}
+h2{font-size:clamp(25px,3.2vw,32px);line-height:1.15;font-weight:700;text-wrap:balance;margin:2.2em 0 .6em;color:var(--ink)}
+h3{font-size:20px;line-height:1.3;font-weight:700;margin:1.6em 0 .4em}
+p{margin:0 0 1em}
+a{color:var(--teal)}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;align-items:center;height:64px}
+.top .logo{height:32px;width:auto;display:block}
+.atc{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.06);display:flex;align-items:center;gap:12px;padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom))}
+.atc .th{width:60px;height:60px;border-radius:8px;object-fit:cover;background:var(--tint);flex:none}
+.atc .pi{display:flex;flex-direction:column;line-height:1.3}.atc .pi b{font-size:15px;font-weight:600}.atc .pi span{font-size:14px;font-weight:700}
+.atc .pi{min-width:0}.atc .btn{margin-left:auto;flex:none;text-align:center;line-height:1.25}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 22px;border-radius:999px;background:var(--navy);color:#ffffff;font:700 16px/1.2 Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:740px;margin:0 auto;padding:0 max(5vw,18px)}
+.wide{max-width:1000px;margin:0 auto;padding:0 max(5vw,18px)}
+.tag{font:700 12px/1 Poppins,sans-serif;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:5px 8px;display:inline-block;margin-top:28px}
+.by{display:flex;gap:14px;align-items:center;padding:14px 0;border-block:1px solid var(--line);margin-bottom:22px}
+.av{width:52px;height:52px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font:800 18px Poppins,sans-serif;color:var(--ink);flex:none;overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.by b{font:700 16px/1.3 Poppins,sans-serif;display:block}.by span{display:block;font:500 14px/1.4 Poppins,sans-serif;color:var(--soft)}
+.img{margin:6px 0 26px}.img img{width:100%;height:auto;display:block;border-radius:16px;background:var(--tint)}
+.img.dg img{border:1px solid var(--line)}
+.cap{font:500 13px/1.4 Poppins,sans-serif;color:var(--soft);margin:-18px 0 24px}
+.hook{font-size:inherit}
+.hq{margin:8px 0 20px;padding:16px 18px;background:var(--tint);border-left:4px solid var(--teal);font-style:italic;font-size:17px;line-height:1.55}
+.more{font:700 16px Poppins,sans-serif}
+.tick{background:var(--navy);color:var(--bg);overflow:hidden;margin:34px 0 0;padding:12px 0}
+.tick .row{display:flex;gap:42px;width:max-content;animation:run 38s linear infinite;font:700 14px Poppins,sans-serif;white-space:nowrap}
+.tick .row span::before{content:"✓  ";color:var(--teal)}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tick .row{animation:none;flex-wrap:wrap;width:auto;padding:0 18px;gap:10px 24px}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0}
+.stat{background:var(--tint);border:1px solid #9fd6df;border-radius:18px;padding:20px 18px;container-type:inline-size}
+.stat b{display:block;font:800 min(40px,20cqi)/1 Poppins,sans-serif;color:var(--teal);margin-bottom:8px;white-space:nowrap}
+.stat span{font:500 15px/1.4 Poppins,sans-serif}
+.pull{font:700 clamp(20px,2.6vw,25px)/1.35 Poppins,sans-serif;color:var(--ink);border-left:4px solid var(--teal);padding:4px 0 4px 18px;margin:26px 0}
+.note{font:500 14px/1.5 Poppins,sans-serif;color:var(--soft)}
+.feat{margin:20px 0;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.feat h3{margin:0 0 6px;font-size:19px}.feat h3 i{font-style:normal;color:var(--teal);margin-right:6px}
+.feat p{margin:0 0 8px}.res{font:700 15px/1.45 Poppins,sans-serif;color:var(--good)}
+.ba{margin:22px 0;padding:20px;border-radius:14px;background:var(--tint)}
+.ba .r{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin:10px 0;font:600 15px Poppins,sans-serif}
+.ba .t{height:26px;background:var(--bg);border-radius:6px;overflow:hidden}.ba .t i{display:block;height:100%;border-radius:6px}
+.ba .v{text-align:right;white-space:nowrap}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.q{border:1px solid #d7d7d7;border-radius:18px;padding:22px;background:#fff}
+.q .s{color:#e8a317;letter-spacing:2px;font-size:15px}.q p{margin:8px 0 10px;font-size:16px}
+.q b{font:700 18px/1.3 Poppins,sans-serif;display:block}.q small{display:block;font:400 13px Poppins,sans-serif;color:var(--soft);margin-bottom:8px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.badges span{font:700 13px/1.3 Poppins,sans-serif;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.cmp{border:1px solid #111;border-radius:16px;overflow:hidden;margin:20px 0}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font:400 14px/1.45 Poppins,sans-serif}
+th{background:#111;color:#fff;font-weight:600;padding:16px 8px;text-align:center;border-right:1px solid #444}th:last-child{border-right:0}
+td{padding:16px 10px;text-align:center;vertical-align:middle;background:#f2f8fd;border-top:1px solid #111;border-right:1px solid #111}td:last-child{border-right:0}
+td:first-child{text-align:left;font-weight:600;font-size:15px}
+td:nth-child(2){background:#e6f6ec;box-shadow:inset 0 0 0 1px #6cc788;font-weight:500}
+.fig{position:relative;min-height:300px;margin:18px 0 6px;background:var(--tint);border-radius:14px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+ul.chk{padding:0;list-style:none}ul.chk li{padding-left:28px;position:relative;margin:8px 0}
+ul.chk li::before{content:"✓";position:absolute;left:4px;color:var(--teal);font-weight:800;font-family:Poppins,sans-serif}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0;align-items:start}.offers.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-inline:auto}
+.of{border:2px solid var(--line);border-radius:16px;padding:20px;background:var(--card);font-family:Poppins,sans-serif}
+.of.pop{border-color:var(--teal);box-shadow:0 10px 30px -18px var(--teal)}
+.of .lb{font:800 12px/1 Poppins;color:var(--bg);background:var(--teal);border-radius:4px;padding:5px 8px;display:inline-block;margin-bottom:10px}
+.of h3{margin:0 0 4px;font-size:21px}.of .d{font-weight:700;color:var(--teal);margin:0 0 10px}
+.of ul{padding-left:18px;margin:0 0 14px;font-size:15px}.of .pr{font:800 28px Poppins;margin:0 0 4px}.of .pr s{font:500 16px Poppins;color:var(--soft);margin-right:8px}
+.of .btn{width:100%}
+.guar{background:var(--tint);border-radius:18px;padding:clamp(20px,3vw,32px);margin:30px 0}
+.guar h2{margin-top:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 4px;font:700 17px/1.35 Poppins,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px}
+summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}details p{padding:0 4px}
+.letter{border-top:1px solid var(--line);margin-top:40px}
+.sig{font:700 16px/1.5 Poppins,sans-serif;margin:24px 0}.sig span{font-weight:500;color:var(--soft);display:block}
+.final{max-width:460px;margin:30px auto 10px;border:2px solid var(--teal);border-radius:18px;padding:24px;text-align:center;font-family:Poppins,sans-serif;background:var(--card)}
+.final .lb{font:800 12px/1 Poppins;color:var(--bg);background:var(--teal);border-radius:4px;padding:5px 8px;display:inline-block}
+.final h3{font-size:24px;margin:10px 0 4px}.final ul{text-align:left;font-size:15px;padding-left:20px;margin:0 0 14px}
+.final .pr{font:800 34px Poppins;margin:6px 0}.final .pr s{font:500 18px Poppins;color:var(--soft);margin-right:8px}
+.final .save{color:var(--good);font-weight:800}.final .btn{width:100%;margin-top:12px}
+.cta{text-align:center;margin:28px 0}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font:600 13px Poppins,sans-serif;color:var(--soft);margin-top:10px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 40px;font:500 13px/1.6 Poppins,sans-serif;color:var(--soft)}
+@media(max-width:760px){.offers,.offers.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:15.5px}h1{font-size:29px}h2{font-size:24px}
+.stats{grid-template-columns:minmax(0,1fr)}.quotes{grid-template-columns:minmax(0,1fr)}
+.quotes .q:nth-child(odd){margin-left:12%}.quotes .q:nth-child(even){margin-right:12%}
+table{font-size:12px}th{font-size:13px;padding:12px 4px}td{padding:12px 6px}td:first-child{font-size:13px}
+.atc{gap:10px}.atc .th{width:52px;height:52px}.atc .pi b{font-size:13px}.atc .pi span{font-size:13px}.atc .btn{font-size:14px;padding:10px 14px;white-space:normal;max-width:160px}}
+@media(max-width:400px){.atc .btn{font-size:13px;padding:10px 12px}}
+</style>
+</head>
+<body>
+
+<header class="top"><img class="logo" src="img/logo.png" alt="toothpod" width="1086" height="350"></header>
+<div class="atc">
+  <img class="th" src="img/thumb.jpg" alt="" width="220" height="220">
+  <div class="pi"><b>Toothpod Dental Gum</b><span><span data-price="monthly.first">$48</span> <span data-currency>USD</span> with Subscribe &amp; Save</span></div>
+  <a class="btn" href="#offer">Check Toothpod Availability</a>
+</div>
+
+<article class="wrap">
+  <h1>Plaque-Removing Dental Gum Improves Oral Hygiene in 14 Days</h1>
+
+  <div class="by">
+    <div class="av"><img src="img/sara.jpg" alt="" width="192" height="192"></div>
+    <div><b>Sara Shea, RDH</b><span>Registered Dental Hygienist, Toothpod Clinical Team · Dec 3, 2026 · 6 min read</span></div>
+  </div>
+
+  <figure class="img"><img src="img/hero.jpg" alt="A clear dental model biting a Toothpod gum piece next to a Toothpod sachet on a teal background" width="1600" height="893"></figure>
+  <p class="cap">600+ Dental offices across North America partnered with Toothpod.</p>
+
+  <blockquote class="hq">Do you brush twice a day and still hear "let's talk about your plaque" at every cleaning?</blockquote>
+  <p class="hook"><b>Here's what most people don't realize:</b> You're not a bad brusher. You're not lazy. The problem is the hours <i>between</i> your brushes.</p>
+  <p class="hook">As a hygienist, I clean the teeth of people who do everything right. They brush morning and night. Most of them floss. And six months later, the plaque is back along the same gumline. I used to think gum was candy with good PR. Then I saw what one gum did in 14 days, and I had to read the numbers twice...</p>
+  <p><a class="more" href="#chair">Keep reading Sara's story ↓</a></p>
+</article>
+
+<div class="tick" aria-label="Used in 600+ dental offices. 100% money-back guarantee. Sugar-free and fluoride-free. Free shipping on subscriptions.">
+  <div class="row" aria-hidden="true">
+    <span>Used in 600+ dental offices</span><span>100% money-back guarantee</span><span>Sugar-free &amp; fluoride-free</span><span>Free shipping on subscriptions</span>
+    <span>Used in 600+ dental offices</span><span>100% money-back guarantee</span><span>Sugar-free &amp; fluoride-free</span><span>Free shipping on subscriptions</span>
+    <span>Used in 600+ dental offices</span><span>100% money-back guarantee</span><span>Sugar-free &amp; fluoride-free</span><span>Free shipping on subscriptions</span>
+    <span>Used in 600+ dental offices</span><span>100% money-back guarantee</span><span>Sugar-free &amp; fluoride-free</span><span>Free shipping on subscriptions</span>
+  </div>
+</div>
+
+<article class="wrap">
+  <h2 id="chair">What I Kept Seeing in the Chair</h2>
+  <p>Every day I ask my patients the same question: "How's the brushing going?" And almost every day I get the same honest answer: "Good! Twice a day."</p>
+  <p>I believe them. Their teeth tell me the brushing is real. But their teeth also tell me what happens <i>between</i> the brushing.</p>
+  <p>The morning latte, sipped for an hour. The soda at lunch. The granola bar at 3pm. The glass of wine with dinner. Every one of those moments starts the same clock: your mouth turns acidic, and for a while after you eat or drink, that acid works on your enamel while plaque bacteria feed on whatever's left behind.</p>
+  <p>Your toothbrush is at home. It covers two moments a day. The rest of the day, your teeth are on their own.</p>
+  <figure class="img dg"><img src="img/day.jpg" alt="Timeline of a day: brush at 7 AM, acid spikes after 9 AM coffee, 12 PM lunch, 3 PM snack and 6 PM dinner, brush at 10 PM. 15 hours with no brushing." width="1600" height="893" loading="lazy"></figure>
+
+  <div class="stats">
+    <div class="stat"><b>2x</b><span>How often most of us brush in a day</span></div>
+    <div class="stat"><b>15 hrs</b><span>The gap between a 7 AM and a 10 PM brush, with every coffee, meal and snack inside it</span></div>
+    <div class="stat"><b>2 billion+</b><span>People worldwide living with untreated tooth decay</span></div>
+  </div>
+
+  <p>Meanwhile, the gum aisle sells billions of pieces a year that do one thing: cover up your breath. That's not oral care. That's air freshener for your mouth.</p>
+
+  <h2>The Pattern I Couldn't Ignore</h2>
+  <p>Here's what nobody tells you at the sink: <b>the damage doesn't happen when you brush. It happens in the window after you eat.</b></p>
+  <p>Dental professionals call it the acid window. After coffee, soda or most food, the pH in your mouth drops. Until it climbs back up, your enamel is under pressure and plaque has its best chance to build.</p>
+  <figure class="img dg"><img src="img/acid.jpg" alt="Illustration: a molar after coffee with acid and plaque on the enamel and a pH gauge reading acidic, next to the same tooth 10 minutes after Toothpod with a clean surface and a pH gauge reading balanced" width="1600" height="893" loading="lazy"></figure>
+  <p class="cap">Illustration.</p>
+  <p>So why don't the usual fixes help? Mint gum just masks breath. Mouthwash lives under your bathroom sink. And brushing at work? Nobody wants to brush their teeth at the shared office sink while someone from accounting waits for the tap.</p>
+  <p>I kept coming back to one question: <b>What if you could close that window in 10 minutes, anywhere, with no sink at all?</b></p>
+
+  <h2>The 14-Day Study That Changed My Mind</h2>
+  <p>A team at a top U.S. dental school put that question to the test. In a pilot study, 50 healthy adults ages 23 to 53 chewed 4 pieces of Toothpod a day for 14 days. They also chewed a gum that looked and tasted the same but had none of Toothpod's active ingredients.</p>
+  <p>Then they measured the plaque and debris on everyone's teeth, the same way I measure it in the chair.</p>
+
+  <div class="stats">
+    <div class="stat"><b>58%</b><span>Drop in plaque and debris score in just 14 days</span></div>
+    <div class="stat"><b>2x+</b><span>The plaque reduction of the same gum without Toothpod's active ingredients</span></div>
+    <div class="stat"><b>−43%</b><span>Bacteria linked to tooth decay after chewing 3 Toothpods (Toothpod's own study)</span></div>
+  </div>
+
+  <div class="ba" role="img" aria-label="Average debris score fell from 0.90 before to 0.38 after the Toothpod phase">
+    <div class="ui" style="font-weight:800">Average plaque and debris score (lower is cleaner)</div>
+    <div class="r"><span>Before</span><div class="t"><i style="width:90%;background:var(--warn)"></i></div><span class="v">0.90</span></div>
+    <div class="r"><span>After 14 days</span><div class="t"><i style="width:38%;background:var(--good)"></i></div><span class="v">0.38</span></div>
+  </div>
+
+  <p>That's the part that shocked me. Same chewing. Same 14 days. The only difference was what was inside the gum, and Toothpod's version cut plaque more than twice as much.</p>
+  <p class="note">Google "toothpod clinical trial" to read it for yourself. Toothpod does not replace brushing.</p>
+
+  <h2>Introducing Toothpod: The Smart Gum Built for the Hours Between Brushing</h2>
+  <p>Toothpod was created in Toronto with University of Toronto researchers, and it started where most oral care never does: in dental offices. Hygienists like me handed it to patients at the end of a cleaning. Today it's used in 600+ dental offices, and now you can get it online.</p>
+  <p><b>It's a sugar-free, fluoride-free dental gum you chew for 10 to 15 minutes after a meal, snack or coffee.</b> Here's what makes it different from every pack at the checkout counter:</p>
+
+  <div class="feat"><h3><i>1.</i>Balances pH in Minutes</h3>
+    <p>In Toothpod's own testing, salivary pH climbed from 6.8 right after a cup of coffee to about 8.6 within a minute of chewing.</p>
+    <p class="res">Result: your mouth gets out of the acid zone fast, instead of sitting in it all afternoon.</p></div>
+  <div class="feat"><h3><i>2.</i>Tooth-Strengthening Hydroxyapatite</h3>
+    <p>Hydroxyapatite is the same mineral your enamel is made of. Every piece of Toothpod puts more of it in your mouth while you chew, right when your teeth need support.</p>
+    <p class="res">Result: promotes enamel health every time you chew.</p></div>
+  <div class="feat"><h3><i>3.</i>Fights Plaque and Cavity-Causing Bacteria</h3>
+    <p>Magnolia bark extract and resveratrol, sweetened with xylitol instead of sugar. In Toothpod's own study, bacteria linked to gum inflammation dropped 35% and bacteria linked to bad breath dropped 33%, while good bacteria went up 42%.</p>
+    <p class="res">Result: a cleaner mouth that supports healthy gums between cleanings.</p></div>
+  <div class="feat"><h3><i>4.</i>Made for Real Life</h3>
+    <p>Individual packs that live in your purse, desk or car. No sink, no water, no toothbrush. It doesn't stick to your teeth. No sugar, no aspartame, no dyes.</p>
+    <p class="res">Result: you'll actually use it, after lunch, after coffee, wherever you are.</p></div>
+
+  <h2>From Dental Offices to Your Bag</h2>
+  <p>Toothpod earned its reputation one patient at a time, handed out by people who look in mouths for a living. Here's what people who chew it every day are saying:</p>
+</article>
+
+<div class="wide">
+  <div class="quotes">
+    <div class="q"><b>Nancy D.</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"When i had my teeth cleaned after finishing my first 3 packs, I was asked what kind of electric toothbrush I used."</p></div>
+    <div class="q"><b>Dora V.</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"The toothpod product is THE best. My husband and I have it after every meal - if we cannot brush our teeth right away. The packs are easy to carry.. found the product at my dentist's office and have been ordering it since…."</p></div>
+    <div class="q"><b>Laura T.</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"This is my second 3‑pack order of Toothpod, and I'm loving the results. My teeth feel cleaner, my gums look healthier, and I'm actually excited for my next dental appointment — I'm expecting some pleasantly surprising feedback on my dental health."</p></div>
+    <div class="q"><b>Luke G.</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"Excellent product. Has become an after-lunch staple before afternoon meetings."</p></div>
+    <div class="q"><b>JCS</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"This was unexpectedly the best thing I threw in my travel bag. Pleasant flavour and so convenient when you're on the go and drink espresso or eat salmon or the likes. Left my mouth feeling clean and my teeth felt just brushed without brushing. I loved this stuff and I haven't chewed gum since high school… it's been a day or two. 😉"</p></div>
+    <div class="q"><b>Linda P.</b><small>Verified buyer</small><div class="s">★★★★★</div><p>"Love it. My teeth feel another level of clean. I usually don't like chewing gum but the texture and consistency of the gum is perfect. Doesn't get hard when chewed for the time suggested. I'm really pleased with this product."</p></div>
+  </div>
+</div>
+
+<article class="wrap">
+  <p class="pull">"I love recommending Toothpods to my cavity-prone patients as an easy addition to their oral care routine."<br><span class="note">Heather Alexander, HIAOMT, RDH</span></p>
+  <div class="badges"><span>Beauty Independent 2026 Beacon Award</span><span>Yahoo Shopping: 18 Best Oral Hygiene Products</span><span>As seen in The Globe and Mail, ELLE, Women's Health, BetaKit</span></div>
+
+  <h2>Why Regular Gum (and Brushing Alone) Keeps Coming Up Short</h2>
+  <p>I've seen people try everything to keep their teeth clean between brushes. Here's the honest side-by-side:</p>
+  <div class="cmp"><table>
+    <thead><tr><th>Feature</th><th>Toothpod</th><th>Regular gum</th></tr></thead>
+    <tbody>
+      <tr><td>Made for</td><td>The window after meals and coffee</td><td>Covering up breath</td></tr>
+      <tr><td>Balances pH</td><td>Yes, within minutes</td><td>Some saliva, no active ingredients</td></tr>
+      <tr><td>Enamel support</td><td>Micron-sized hydroxyapatite</td><td>None</td></tr>
+      <tr><td>Fights plaque</td><td>Yes, studied in a 14-day pilot</td><td>Not studied</td></tr>
+      <tr><td>Sweetener</td><td>Xylitol</td><td>Often sugar or aspartame</td></tr>
+      <tr><td>Dyes</td><td>None</td><td>Common</td></tr>
+      <tr><td>Texture</td><td>Doesn't stick to teeth</td><td>Often sticks to teeth and dental work</td></tr>
+      <tr><td>Where you find it</td><td>600+ dental offices</td><td>The checkout counter</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Why regular gum doesn't work:</h3>
+  <p>Most gum is made to taste good and hide your breath. That's the whole job. It feels like you did something for your teeth, but nothing in it was built for the window after you eat.</p>
+  <h3>Why Toothpod works:</h3>
+  <p>Because it was built for the 10 minutes after you eat, with ingredients chosen for your teeth, not for flavor. And it's designed to work alongside your brushing and flossing, never instead of them. That's exactly why hygienists hand it out.</p>
+
+  <h2>How Toothpod Works in Your Mouth</h2>
+  <p class="note" style="margin-top:-6px">The science behind the 10 minutes after you eat</p>
+  <p>I'm not asking you to take my word for it. Here's what's going on in there.</p>
+  <h3>The acid window, measured</h3>
+  <div class="fig" role="img" aria-label="Salivary pH after a coffee while chewing Toothpod: 6.8 at the start, about 8.6 at 1 minute, 8.2 at 5, 8.1 at 10, 7.8 at 15, 7.5 at 20 and 7.7 at 30 minutes"><svg id="ph"></svg></div>
+  <p class="note">Salivary pH after a cup of coffee, from Toothpod's own testing.</p>
+  <h3>What your teeth need between brushes</h3>
+  <p>Two things: the pH back up out of the acid zone, and the plaque and bacteria that build after you eat disrupted. Brushing does both, twice a day. Regular gum makes a little saliva and stops there.</p>
+  <h3>What Toothpod adds</h3>
+  <figure class="img dg"><img src="img/ingredients.jpg" alt="Toothpod gum piece with its four key ingredients: hydroxyapatite promotes enamel health, magnolia bark fights plaque, resveratrol supports gum health, xylitol is a sugar-free sweetener" width="1600" height="1195" loading="lazy"></figure>
+  <h3>What this means for you</h3>
+  <p>In a small 10-minute test, the plaque stained by a disclosing tablet dropped by about half after chewing 2 Toothpods, compared with about 22% for another xylitol gum. So ten minutes after lunch, your mouth is back on track. No sink. No toothbrush. Nobody watching you floss in the office bathroom.</p>
+
+  <h2 id="offer">Get the Same Gum Dental Offices Hand Their Patients</h2>
+  <p>Choose the option that fits your day.</p>
+</article>
+
+<div class="wide">
+  <div class="offers two">
+    <div class="of pop"><span class="lb">MOST POPULAR</span><h3>Monthly</h3><p class="d">60 pieces · A month at 2 a day</p><ul><li>A full month of chewing twice a day</li><li>20% off your first order, 25% off every refill</li><li>Free shipping, cancel after two paid orders</li><li>100% money-back guarantee</li></ul><p class="pr"><span data-price="monthly.first">$48</span> <span class="note" data-currency>USD</span></p><p class="note">First order with Subscribe &amp; Save, then <span data-price="monthly.refill">$45</span> a month. Or <span data-price="monthly.once">$60</span> one-time.</p><a class="btn" href="#offer"><span>Get Monthly for <span data-price="monthly.first">$48</span></span></a></div>
+    <div class="of"><span class="lb">FOR TWO</span><h3>Household</h3><p class="d">100 pieces · A month for two</p><ul><li>Enough for two people, or every bag you own</li><li>20% off your first order, 25% off every refill</li><li>Free shipping</li><li>100% money-back guarantee</li></ul><p class="pr"><span data-price="household.first">$64</span> <span class="note" data-currency>USD</span></p><p class="note">First order with Subscribe &amp; Save, then <span data-price="household.refill">$60</span> a month. Or <span data-price="household.once">$80</span> one-time.</p><a class="btn" href="#offer"><span>Get Household for <span data-price="household.first">$64</span></span></a></div>
+  </div>
+</div>
+
+<article class="wrap">
+  <h3>Why most people choose Monthly:</h3>
+  <ul class="chk">
+    <li><b>One pack at your desk</b>, for after lunch</li>
+    <li><b>One pack in the car</b>, for after the drive-thru coffee</li>
+    <li><b>One pack in your bag</b>, for dinners out and travel</li>
+  </ul>
+  <p>Toothpod works best as a habit, after every meal and every coffee. With a pack everywhere you eat, you'll never be stuck without one.</p>
+  <div class="trust"><span>100% money-back guarantee</span><span>Used in 600+ dental offices</span><span>Secure checkout</span><span>Sugar-free · fluoride-free</span></div>
+
+  <div class="guar">
+    <h2>My "Next Cleaning" Promise to You</h2>
+    <p>I want you to walk into your next cleaning feeling good about it. So here's the deal:</p>
+    <p><b>Try Toothpod risk-free for 30 days.</b></p>
+    <p>Chew it after lunch. Chew it after coffee. If you don't love it, for any reason, reach out and get your money back. 100% money-back guarantee. No hoops.</p>
+    <h3>Why I'm so confident:</h3>
+    <p>Because in a 14-day pilot study, Toothpod cut plaque more than twice as much as the same gum without its active ingredients. Because 600+ dental offices hand it to their patients. And because once you feel how clean your teeth feel after lunch, plain gum is hard to go back to.</p>
+    <p>You have nothing to lose. If Toothpod turns the 10 minutes after your coffee into something that works for your teeth instead of against them, it's earned its spot in your bag.</p>
+    <div class="cta"><a class="btn" href="#offer">Try It Risk-Free</a></div>
+    <p class="note" style="text-align:center">100% money-back guarantee within 30 days of purchase.</p>
+  </div>
+
+  <h2>A Quick Heads-Up</h2>
+  <p>Toothpod has sold out twice this year. The last time it went viral, with over 4 million views in a single week, it turned into our biggest sales week ever. If you're ready to give it a try, I'd order while it's in stock.</p>
+
+  <h2>Common Questions</h2>
+  <details><summary>Does Toothpod replace brushing?</summary><p>No. Toothpod is an addition to brushing and flossing, never a replacement. It's for everything in between.</p></details>
+  <details><summary>When should I chew it?</summary><p>After a meal, snack or coffee. Chew for 10 to 15 minutes. Most people get the most out of it as a habit, about twice a day.</p></details>
+  <details><summary>What does it taste and feel like?</summary><p>A mild peppermint. It starts a little crumbly, then softens into gum, and it's made not to stick to your teeth. Customers say the flavor lasts the whole chew.</p></details>
+  <details><summary>I have braces or aligners. Can I use it?</summary><p>Its texture is made not to stick, so many people with aligners chew it between meals. Check with your orthodontist about your own setup.</p></details>
+  <details><summary>Why is it fluoride-free?</summary><p>Toothpod is built around hydroxyapatite, magnolia bark, resveratrol and xylitol instead. Keep using your regular toothpaste at the sink.</p></details>
+  <details><summary>What's the difference between micron and nano hydroxyapatite?</summary><p>It comes down to particle size. Nano particles are so small that EU safety regulators have looked at them closely and advised against some nano forms. Micron-sized particles are larger and backed by clinical trials where hydroxyapatite toothpaste protected against cavities as well as fluoride. So that's what we use.</p></details>
+  <details><summary>Can kids use it?</summary><p>Toothpod is made for adults and kids over 5. For younger children, ask your dentist.</p></details>
+  <details><summary>How long does a pack last?</summary><p>Each pack has 20 pieces. Monthly (60 pieces) lasts about a month if you chew twice a day, and Household (100 pieces) covers two people.</p></details>
+  <details><summary>Is Toothpod a Canadian company?</summary><p>Yes, Toothpod was founded in Toronto. Shipping is free on subscriptions.</p></details>
+  <details><summary>What's your return policy?</summary><p>Every order is covered by our 100% money-back guarantee for 30 days. If you don't love it, reach out and we'll refund you.</p></details>
+
+  <div class="letter">
+    <h2>Give Your Teeth the Same Help Dental Offices Give Their Patients</h2>
+    <p><b>A personal note from Sara:</b></p>
+    <p>I've spent my career looking in mouths, and here's what I know for sure: most people are trying. You brush. You floss, most nights. And you still get the talk at your cleaning.</p>
+    <p>If that's you, I want you to hear this from a hygienist: <b>you're not failing. Your routine just has a 15-hour hole in it.</b></p>
+    <p>Toothpod fills that hole. Ten minutes after lunch. Ten minutes after your coffee. That's it.</p>
+    <p>One of our customers, Nancy, finished her first 3 packs and went in for a cleaning. Her hygienist asked what kind of electric toothbrush she used.</p>
+    <p>I can't promise you the same thing. But I'd love for your next cleaning to go the way Nancy's did.</p>
+    <p>Try it for 30 days. If it doesn't earn a permanent spot in your bag, get every penny back.</p>
+    <div class="cta"><a class="btn" href="#offer">Get Toothpod Now</a><div class="trust"><span>100% money-back guarantee</span><span>Secure checkout</span><span>Used in 600+ dental offices</span></div></div>
+    <p class="sig">Sara Shea, RDH<span>Registered Dental Hygienist, Toothpod Clinical Team</span></p>
+  </div>
+
+  <div class="final">
+    <span class="lb">MOST POPULAR</span>
+    <h3>Monthly: 20% Off Your First Order</h3>
+    <ul>
+      <li>60 pieces, a full month of chewing twice a day</li>
+      <li>One pack for your desk, car and bag</li>
+      <li>Then 25% off every refill, <span data-price="monthly.refill">$45</span> a month</li>
+      <li>Free shipping, cancel after two paid orders</li>
+      <li>100% money-back guarantee for 30 days</li>
+    </ul>
+    <p class="pr"><span data-price="monthly.first">$48</span> <span class="note" data-currency>USD</span></p>
+    <p class="save">20% off with Subscribe &amp; Save · Free shipping</p>
+    <p class="note">Or <span data-price="monthly.once">$60</span> one-time</p>
+    <a class="btn" href="#offer"><span>Get Toothpod for <span data-price="monthly.first">$48</span></span></a>
+  </div>
+
+  <footer>
+    <p>Toothpod supports, and does not replace, brushing and flossing. Pilot study: 50 healthy adults, 4 pieces a day for 14 days, compared with a matched gum without active ingredients; results measured by plaque and debris score. Bacteria and pH figures come from Toothpod's own testing. Customer reviews are shown as written.</p><p>.</p>
+  </footer>
+</article>
+
+<script>
+{
+  const s=document.getElementById('ph');
+  const pts=[[0,6.8],[1,8.6],[5,8.2],[10,8.1],[15,7.8],[20,7.5],[30,7.7]];
+  const draw=()=>{
+    const W=s.clientWidth,H=s.clientHeight,small=W<520;
+    const L=small?34:48,R=16,T=24,B=small?36:44;
+    const x=m=>L+(W-L-R)*m/30,y=v=>T+(H-T-B)*(9.2-v)/(9.2-6.4);
+    const cs=getComputedStyle(document.documentElement);
+    const ink=cs.getPropertyValue('--soft').trim()||'#4a5873',teal=cs.getPropertyValue('--teal').trim()||'#2aa3b5';
+    let g='';
+    [6.5,7,7.5,8,8.5,9].forEach(v=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="${ink}" stroke-opacity="${v===7?.6:.15}" ${v===7?'stroke-dasharray="5 5"':''}/>`;if(!small||v%1===0)g+=`<text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="${ink}" font-family="Poppins,sans-serif">${v.toFixed(1)}</text>`});
+    g+=`<text x="${W-R}" y="${y(7)-6}" text-anchor="end" font-size="12" fill="${ink}" font-family="Poppins,sans-serif">neutral 7.0</text>`;
+    (small?[0,10,20,30]:[0,5,10,15,20,25,30]).forEach(m=>{g+=`<text x="${x(m)}" y="${H-B+20}" text-anchor="middle" font-size="12" fill="${ink}" font-family="Poppins,sans-serif">${m}${m===30?' min':''}</text>`});
+    const d=pts.map((p,i)=>`${i?'L':'M'}${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}`).join(' ');
+    g+=`<path d="${d} L${x(30)} ${H-B} L${x(0)} ${H-B}Z" fill="${teal}" fill-opacity=".12"/><path d="${d}" fill="none" stroke="${teal}" stroke-width="3" stroke-linejoin="round"/>`;
+    pts.forEach(p=>{g+=`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="4.5" fill="${teal}"/>`});
+    g+=`<text x="${x(0)+8}" y="${y(6.8)+18}" font-size="12" font-weight="700" fill="${ink}" font-family="Poppins,sans-serif">6.8 after coffee</text>`;
+    g+=`<text x="${x(1)+8}" y="${y(8.6)-8}" font-size="12" font-weight="700" fill="${ink}" font-family="Poppins,sans-serif">about 8.6 within a minute</text>`;
+    s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=g;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+<script src="../assets/prices.js"></script>
+<script src="../assets/pricing.js"></script>
+</body>
+</html>

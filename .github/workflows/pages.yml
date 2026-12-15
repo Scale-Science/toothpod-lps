@@ -1,0 +1,55 @@
+name: Update prices and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Every 6 hours, at 17 minutes past (avoids the busy top of the hour).
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh prices from toothpod.co
+        id: prices
+        # If toothpod.co can't be read, keep the last good prices and still deploy.
+        continue-on-error: true
+        run: python3 scripts/update_prices.py
+
+      - name: Commit new prices
+        if: steps.prices.outcome == 'success'
+        run: |
+          if git diff --quiet -- assets/prices.js; then
+            echo "No price changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/prices.js
+          git commit -m "Update prices from toothpod.co"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
